@@ -6,7 +6,7 @@
 
 ## Yêu cầu làm việc nhóm
 ### Đối với Kicad, 
-- Thực hiện đầy đủ giống project: https://vidieukhien.net/mo-hinh-su-dung-git-branches-hieu-qua/
+- Thực hiện đầy đủ giống project: https://github.com/iotmakervn/iot-wifi-uno-hw
 - Đảm bảo việc mở dự án ở máy khác không bị thiếu thư viện
 - Đảm bảo có file `svg` cho schematic - README.md, giúp người khác không có phần mềm có thể xem dễ dàng
 - Đảm bảo có file hiển thị 3D đầy đủ khi export
